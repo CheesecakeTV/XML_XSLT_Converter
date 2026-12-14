@@ -19,9 +19,9 @@ def xml_file_to_html_file(
     html_path.write_bytes(result)
     return result
 
-html_out = Path("test.html")
-doc_xml = Path("1.xml")
-doc_xslt = Path("NaviTEK-II_Report.xslt")
-
-xml_file_to_html_file(doc_xml, doc_xslt, html_out)
+# html_out = Path("test.html")
+# doc_xml = Path("1.xml")
+# doc_xslt = Path("NaviTEK-II_Report.xslt")
+#
+# xml_file_to_html_file(doc_xml, doc_xslt, html_out)
 

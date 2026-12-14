@@ -1,7 +1,6 @@
 from tempfile import TemporaryDirectory
 from pathlib import Path
 import os
-import platform
 import subprocess
 import time
 
