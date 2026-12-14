@@ -1,0 +1,8 @@
+venv
+.idea
+.python-version
+*.xml
+*.xslt
+*.html
+
+
