@@ -83,7 +83,7 @@ class Main(sg.BasePopupNonblocking):
             ]
         ]
 
-        super().__init__(layout, title="XML to HTML")
+        super().__init__(layout, title="XML to HTML", grab_anywhere=True)
         self.xml_elem = xml_elem
         self.xslt_elem = xslt_elem
         self.information_elem = information
@@ -91,6 +91,8 @@ class Main(sg.BasePopupNonblocking):
         xslt_file = save_file.get("xslt")
         self.xslt_elem.value = xslt_file
         self.xslt_elem.throw_event()
+
+        self.w.bind_event(sg.Event.Control_Q, key_function=self.w.close)
 
         #self.update_information()
 
