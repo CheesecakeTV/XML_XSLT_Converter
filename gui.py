@@ -19,7 +19,7 @@ _FILEBROWSE_DONE = lambda val, elem, w: (   # This has gotten out of hand and sh
 # Check of the (single value) file exists, if one is selected
 _TEST_IF_FILE_EXISTS = lambda val, elem: (
     elem.update(background_color=_ERROR_COLOR)
-) if not Path(val).exists() else (
+) if val and not Path(val).exists() else (
     None
 )
 
